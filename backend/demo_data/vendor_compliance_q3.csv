@@ -1,0 +1,25 @@
+vendor_id,vendor_name,department,compliance_pct,on_time_delivery,approval_rate,safety_score,has_dpa_exemption,data_accuracy
+V001,Alpha Logistics,Operations,72,0.88,0.81,0.95,No,0.91
+V002,Beta Manufacturing,Manufacturing,68,0.90,0.79,0.83,No,0.89
+V003,Gamma Supplies,Procurement,94,0.97,0.90,0.96,No,0.97
+V004,Delta Freight,Operations,61,0.83,0.75,0.90,No,0.85
+V005,Epsilon Parts,Manufacturing,88,0.95,0.86,0.79,No,0.92
+V006,Zeta Consulting,Professional Services,97,0.99,0.95,0.98,No,0.98
+V007,Theta Systems,IT,58,0.80,0.70,0.92,Yes,0.80
+V008,Iota Traders,Procurement,75,0.91,0.83,0.94,No,0.88
+V009,Kappa Industrial,Manufacturing,64,0.86,0.77,0.75,No,0.83
+V010,Lambda Freight,Operations,80,0.93,0.88,0.91,No,0.90
+V011,Mu Parts,Manufacturing,55,0.79,0.68,0.71,No,0.78
+V012,Nu Consulting,Professional Services,91,0.96,0.92,0.95,No,0.95
+V013,Xi Traders,Procurement,70,0.89,0.80,0.90,No,0.87
+V014,Omicron Logistics,Operations,66,0.84,0.74,0.88,No,0.86
+V015,Pi Systems,IT,73,0.90,0.82,0.93,No,0.89
+V016,Rho Industrial,Manufacturing,60,0.82,0.72,0.77,No,0.81
+V017,Sigma Freight,Operations,84,0.94,0.87,0.92,No,0.91
+V018,Tau Consulting,Professional Services,95,0.98,0.93,0.97,No,0.96
+V019,Upsilon Parts,Manufacturing,62,0.85,0.73,0.74,No,0.82
+V020,Phi Traders,Procurement,77,0.92,0.84,0.93,No,0.89
+V021,Chi Systems,IT,59,0.81,0.71,0.90,No,0.83
+V022,Psi Logistics,Operations,86,0.95,0.89,0.94,No,0.92
+V023,Omega Industrial,Manufacturing,52,0.78,0.66,0.70,No,0.77
+V024,Alpha2 Freight,Operations,69,0.87,0.78,0.89,No,0.85

@@ -1,0 +1,29 @@
+VENDOR DATA HANDLING POLICY (v3)
+Issued by: Corporate Compliance Office
+
+1. Data Protection Compliance
+All vendors must maintain data handling compliance of at least 90% as measured
+by the quarterly compliance audit. Vendors falling below this threshold are
+subject to review under Clause 4.2. This requirement does not apply if the
+vendor has an active, signed Data Processing Addendum (DPA) exemption on file
+for the audit period, in which case the 90% threshold does not apply.
+
+2. Incident Response
+All security incidents must be reported and remediated within 48 hours of
+detection. Failure to remediate within this window may result in penalty
+under the Master Services Agreement.
+
+3. On-Time Delivery
+Vendors must maintain an on-time delivery rate of at least 95%.
+
+4. Approval Rate
+All purchase requests must be processed with an approval rate of at least
+85% within the standard review cycle.
+
+4.2 Non-Compliance Consequences
+Vendors that fail to meet the compliance requirement in Clause 1 without an
+applicable exception are subject to a financial penalty of up to 5% of
+contract value and may face contract termination upon repeated violation.
+
+5. Safety Score
+All manufacturing vendors must maintain a safety score of at least 92%.

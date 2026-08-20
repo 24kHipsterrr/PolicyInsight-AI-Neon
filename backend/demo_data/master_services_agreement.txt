@@ -1,0 +1,14 @@
+MASTER SERVICES AGREEMENT — EXCERPT (Legal / Contracts)
+
+Section 2.1 Data Protection Compliance
+Vendor shall maintain a data handling compliance rate of at least 96% at all
+times during the term of this Agreement, measured quarterly. This threshold
+supersedes any conflicting departmental guideline.
+
+Section 3.4 Response Time
+Vendor shall respond to all critical support tickets within 24 hours.
+
+Section 5.2 Termination for Cause
+Client may terminate this Agreement for cause if Vendor's compliance rate
+falls below the required threshold for two consecutive quarters without
+remediation.
